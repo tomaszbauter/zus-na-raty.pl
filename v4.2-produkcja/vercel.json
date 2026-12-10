@@ -1,0 +1,38 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/rar", "destination": "/", "permanent": true },
+    { "source": "/rar.html", "destination": "/", "permanent": true },
+    { "source": "/index", "destination": "/", "permanent": true },
+    { "source": "/a1", "destination": "/?utm_source=facebook&utm_campaign=7dni-a&utm_content=d1-przed", "permanent": false },
+    { "source": "/a2", "destination": "/?utm_source=facebook&utm_campaign=7dni-a&utm_content=d2-po", "permanent": false },
+    { "source": "/a3", "destination": "/?utm_source=facebook&utm_campaign=7dni-a&utm_content=d3-przed", "permanent": false },
+    { "source": "/a4", "destination": "/?utm_source=facebook&utm_campaign=7dni-a&utm_content=d4-przed", "permanent": false },
+    { "source": "/a5", "destination": "/?utm_source=facebook&utm_campaign=7dni-a&utm_content=d5-przed", "permanent": false },
+    { "source": "/a6", "destination": "/?utm_source=facebook&utm_campaign=7dni-a&utm_content=d6-po", "permanent": false },
+    { "source": "/a7", "destination": "/?utm_source=facebook&utm_campaign=7dni-a&utm_content=d7-po", "permanent": false },
+    { "source": "/b1", "destination": "/?utm_source=facebook&utm_campaign=7dni-b&utm_content=d1-wymowka", "permanent": false },
+    { "source": "/b2", "destination": "/?utm_source=facebook&utm_campaign=7dni-b&utm_content=d2-odpowiedz", "permanent": false },
+    { "source": "/b3", "destination": "/?utm_source=facebook&utm_campaign=7dni-b&utm_content=d3-wymowka", "permanent": false },
+    { "source": "/b4", "destination": "/?utm_source=facebook&utm_campaign=7dni-b&utm_content=d4-odpowiedz", "permanent": false },
+    { "source": "/b5", "destination": "/?utm_source=facebook&utm_campaign=7dni-b&utm_content=d5-wymowka", "permanent": false },
+    { "source": "/b6", "destination": "/?utm_source=facebook&utm_campaign=7dni-b&utm_content=d6-odpowiedz", "permanent": false },
+    { "source": "/b7", "destination": "/?utm_source=facebook&utm_campaign=7dni-b&utm_content=d7-odpowiedz", "permanent": false }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" }
+      ]
+    },
+    {
+      "source": "/(.*)\\.(mp4|webp|jpg)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000" }]
+    }
+  ]
+}
